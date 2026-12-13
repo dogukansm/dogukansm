@@ -1,70 +1,59 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Doğukan</h1>
-<h3 align="center">I'm a full stack developer with a passion for the back-end</h3>
-
-
-## 🙋‍♂️ About Me
-
-- 🔭 I’m currently working on **[Pudo](https://pudo.com.tr)**
-
-- 👯 I’m looking to collaborate on *OpenSource Projects*
-
-- 👨‍💻 All of my projects are available at *[My WebSite](https://dogukansimsek.com.tr)*
-
-- 📫 How to reach me *dogukansm@icloud.com*
-
-## 🚀 Languages and Tools:
-
-<p align="left"> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/react-native.png"/> </a>
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/344/net-framework.png" width="48" height="48"/> </a>
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/color/344/postgreesql.png" width="48" height="48"/> </a>
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="48" height="48"/> </a> 
-    <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/> </a>   
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a>
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/fluency/344/docker.png" width="48" height="48"/> </a>
-    <a href="https://ionicframework.com/" target="_blank"> <img src="https://img.icons8.com/color/344/ionic.png" width="48" height="48"/> </a>
-</p>
-
-<br/>
+<a href="https://dogukansimsek.com.tr/"><img src="./profile-assets/istanbul.jpg" width="100%" alt="Doğukan Şimşek · Istanbul, Türkiye"></a>
 
 <p align="center">
-    <a href="https://github.com/dogukansm">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" src="https://github-readme-streak-stats.herokuapp.com/?user=dogukansm&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
+  <a href="https://dogukansimsek.com.tr/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/dogukansm/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/channel/UCmOapz4lDU6s5vVaXwxJQig">YouTube</a> &nbsp; · &nbsp;
+  <a href="mailto:dogukansm@icloud.com">Email</a>
 </p>
 
-## 📊 My Github Stats
+# Hi, I’m Doğukan Şimşek
 
-  <br/>
-    <a href="https://github.com/dogukansm/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=dogukansm&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/dogukansm/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dogukansm&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+I’m a **Senior Software Developer at [HDI Sigorta](https://www.hdisigorta.com.tr/)** in Istanbul, where I build business applications for the insurance industry. I’ve been writing software professionally since 2017. I work across the stack, but my favorite place is the back end with C# and .NET.
 
+In 2020, I co-founded **[Globalight](https://globalight.com.tr/)**. We started with management platforms and accounting automation. Today I’m turning Globalight into a mobile game studio.
 
-<br/>
-<br/>
+## Games at Globalight
 
-<a><img alt="Subham Raoniar's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=dogukansm&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
+At pudo, I built tools to manage shipments. With [Idle Bus](https://busstationtycoon.globalight.com.tr/), I got to turn logistics into a game. You start with one platform. **How far can you grow your network?**
 
-<br/>
-<br/>
-
-## Connect with me:
-<p align="left">
-
-<a href = "https://www.linkedin.com/in/dogukansm/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png" height="30"/></a>
-<a href = "https://www.youtube.com/channel/UCmOapz4lDU6s5vVaXwxJQig"><img src="https://img.icons8.com/color/344/youtube-play.png" height="30" /></a>
-<a href = "https://www.instagram.com/alpuguducu/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" height="30"/></a>
+<p align="center">
+  <a href="https://clumsyastronaut.globalight.com.tr/"><img src="./profile-assets/clumsyastronaut-cover.webp" width="32%" alt="Clumsy Astronaut · Space Run"></a>
+  <a href="https://memorylane.globalight.com.tr/"><img src="./profile-assets/memorylane-cover.webp" width="32%" alt="Memory Lane · Tile Match"></a>
+  <a href="https://busstationtycoon.globalight.com.tr/"><img src="./profile-assets/busstationtycoon-cover.webp" width="32%" alt="Idle Bus · Station Tycoon"></a>
 </p>
 
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=dogukansm">
-</a>
-<a href="https://github.com/dogukansm?tab=followers"><img src="https://img.shields.io/github/followers/dogukansm?label=Followers&style=social" alt="GitHub Badge"></a>
+[Explore all games and apps →](https://dogukansimsek.com.tr/#projeler)
+
+## My toolkit
+
+- **Back end** — C#, .NET, ASP.NET MVC, REST APIs
+- **Data** — SQL Server, PostgreSQL, MySQL, MongoDB
+- **Web & mobile** — JavaScript, React, Ionic, HTML, CSS, Bootstrap
+- **Development** — Git, Docker, Postman
+
+<details>
+<summary><strong>Experience & education</strong></summary>
+
+| Company | Role | Period |
+| --- | --- | --- |
+| HDI Sigorta | Senior Software Developer | May 2026 – present |
+| Globalight | Co-Founder | 2020 – present |
+| pudo | Senior Software Developer | May 2024 – Jan 2026 |
+| Arvato Supply Chain Solutions | Senior Software Developer | Dec 2022 – May 2024 |
+| HYPERDEV | Back-End Team Lead | May 2022 – Dec 2022 |
+| HYPERDEV | Software Developer | Feb 2022 – May 2022 |
+| Maltepe University | Software Specialist | Jul 2017 – Feb 2022 |
+| Maltepe University | Assistant | Sep 2016 – Sep 2017 |
+
+I graduated from **Maltepe University** with a bachelor’s degree in Computer Science in 2023. I also earned an associate degree in Computer Programming in 2018, graduating first in my department.
+
+</details>
+
+## Let’s build something
+
+I’m exploring AI-assisted development, automation and data analytics. If you’re working on an open-source .NET tool or a mobile game, I’d love to hear about it.
+
+**[dogukansm@icloud.com](mailto:dogukansm@icloud.com)**
+
+<a href="https://dogukansimsek.com.tr/"><img src="./profile-assets/bosphorus.jpg" width="100%" alt="dogukansm · The Bosphorus at dusk"></a>
