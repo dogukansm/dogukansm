@@ -1,36 +1,43 @@
-<a href="https://dogukansimsek.com.tr/"><img src="./profile-assets/istanbul.jpg" width="100%" alt="Doğukan Şimşek · Istanbul, Türkiye"></a>
+<a href="https://dogukansimsek.com.tr/"><img width="100%" src="https://dogukansimsek.com.tr/assets/bogaz.webp" alt="Doğukan Şimşek · Istanbul at sunset"></a>
 
 <p align="center">
-  <a href="https://dogukansimsek.com.tr/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/dogukansm/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://www.youtube.com/channel/UCmOapz4lDU6s5vVaXwxJQig">YouTube</a> &nbsp; · &nbsp;
-  <a href="mailto:dogukansm@icloud.com">Email</a>
+  <a href="https://dogukansimsek.com.tr/"><img src="https://img.shields.io/badge/Portfolio-FFB463?style=for-the-badge" height="25" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/dogukansm/"><img src="https://img.shields.io/badge/LinkedIn-FF7996?style=for-the-badge" height="25" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/channel/UCmOapz4lDU6s5vVaXwxJQig"><img src="https://img.shields.io/badge/YouTube-AD368B?style=for-the-badge" height="25" alt="YouTube"></a>
+  <a href="mailto:dogukansm@icloud.com"><img src="https://img.shields.io/badge/Email-6337A3?style=for-the-badge" height="25" alt="Email"></a>
 </p>
 
 # Hi, I’m Doğukan Şimşek
 
-I’m a **Senior Software Developer at [HDI Sigorta](https://www.hdisigorta.com.tr/)** in Istanbul, where I build business applications for the insurance industry. I’ve been writing software professionally since 2017. I work across the stack, but my favorite place is the back end with C# and .NET.
+I’m a **Senior Software Developer at [HDI Sigorta](https://www.hdisigorta.com.tr/)** in Istanbul and **co-founder of [Globalight](https://globalight.com.tr/)**. I’ve been building software since 2017, mostly on the back end with C# and .NET.
 
-In 2020, I co-founded **[Globalight](https://globalight.com.tr/)**. We started with management platforms and accounting automation. Today I’m turning Globalight into a mobile game studio.
+At HDI, I develop business applications for insurance teams. At Globalight, I’m turning the software company we started in 2020 into a mobile game studio.
 
 ## Games at Globalight
 
-At pudo, I built tools to manage shipments. With [Idle Bus](https://busstationtycoon.globalight.com.tr/), I got to turn logistics into a game. You start with one platform. **How far can you grow your network?**
-
 <p align="center">
-  <a href="https://clumsyastronaut.globalight.com.tr/"><img src="./profile-assets/clumsyastronaut-cover.webp" width="32%" alt="Clumsy Astronaut · Space Run"></a>
-  <a href="https://memorylane.globalight.com.tr/"><img src="./profile-assets/memorylane-cover.webp" width="32%" alt="Memory Lane · Tile Match"></a>
-  <a href="https://busstationtycoon.globalight.com.tr/"><img src="./profile-assets/busstationtycoon-cover.webp" width="32%" alt="Idle Bus · Station Tycoon"></a>
+  <a href="https://clumsyastronaut.globalight.com.tr/"><img src="https://dogukansimsek.com.tr/assets/products/clumsyastronaut-cover.webp" width="32%" alt="Clumsy Astronaut · Space Run"></a>
+  <a href="https://memorylane.globalight.com.tr/"><img src="https://dogukansimsek.com.tr/assets/products/memorylane-cover.webp" width="32%" alt="Memory Lane · Tile Match"></a>
+  <a href="https://busstationtycoon.globalight.com.tr/"><img src="https://dogukansimsek.com.tr/assets/products/busstationtycoon-cover.webp" width="32%" alt="Idle Bus · Station Tycoon"></a>
 </p>
+
+Dodge asteroids in **Clumsy Astronaut**, reopen a family bakery in **Memory Lane**, or turn one bus platform into a transport network in **Idle Bus**.
 
 [Explore all games and apps →](https://dogukansimsek.com.tr/#projeler)
 
 ## My toolkit
 
+<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,mysql,mongodb,js,react,html,css,bootstrap,git,docker,postman&amp;perline=13" width="650" alt="C#, .NET, PostgreSQL, MySQL, MongoDB, JavaScript, React, HTML, CSS, Bootstrap, Git, Docker, Postman">
+
+<details>
+<summary><strong>Languages, frameworks and tools</strong></summary>
+
 - **Back end** — C#, .NET, ASP.NET MVC, REST APIs
 - **Data** — SQL Server, PostgreSQL, MySQL, MongoDB
 - **Web & mobile** — JavaScript, React, Ionic, HTML, CSS, Bootstrap
 - **Development** — Git, Docker, Postman
+
+</details>
 
 <details>
 <summary><strong>Experience & education</strong></summary>
@@ -56,4 +63,11 @@ I’m exploring AI-assisted development, automation and data analytics. If you�
 
 **[dogukansm@icloud.com](mailto:dogukansm@icloud.com)**
 
-<a href="https://dogukansimsek.com.tr/"><img src="./profile-assets/bosphorus.jpg" width="100%" alt="dogukansm · The Bosphorus at dusk"></a>
+<p align="center">
+  <a href="https://dogukansimsek.com.tr/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://dogukansimsek.com.tr/assets/dogukansm.svg">
+      <img width="150" src="https://dogukansimsek.com.tr/assets/afis.svg" alt="Doğukan Şimşek">
+    </picture>
+  </a>
+</p>
